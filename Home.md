@@ -29,7 +29,7 @@
 
 ## application.properties
 
-# mysql
+### mysql
 
 `spring.datasource.url=jdbc:mysql://localhost:3306/db_example`
 
@@ -39,9 +39,19 @@
 
 `spring.jpa.hibernate.ddl-auto=create`
 
-# postgres
+### postgres
 
 `spring.datasource.url=jdbc:postgresql://localhost:5433/sbapp_db`
+
+`spring.datasource.username=springuser`
+
+`spring.datasource.password=ThePassword`
+
+`spring.jpa.hibernate.ddl-auto=create`
+
+### ms sql server
+
+`spring.datasource.url=jdbc:sqlserver://localhost;databaseName=springbootdb`
 
 `spring.datasource.username=springuser`
 
