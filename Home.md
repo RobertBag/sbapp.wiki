@@ -25,3 +25,11 @@
             <artifactId>lombok</artifactId>
             <optional>true</optional>
         </dependency>
+
+
+## application.properties
+
+`spring.jpa.hibernate.ddl-auto=create`
+`spring.datasource.url=jdbc:mysql://localhost:3306/db_example`
+`spring.datasource.username=springuser`
+`spring.datasource.password=ThePassword`
