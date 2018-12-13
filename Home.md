@@ -1,0 +1,21 @@
+## pom.xml
+        `<dependency>`
+            `<groupId>org.springframework.boot</groupId>`
+            `<artifactId>spring-boot-starter-data-jpa</artifactId>`
+        `</dependency>`
+
+        `<dependency>`
+            `<groupId>com.microsoft.sqlserver</groupId>`
+            `<artifactId>mssql-jdbc</artifactId>`
+            `<scope>runtime</scope>`
+        `</dependency>`
+        `<dependency>`
+            `<groupId>mysql</groupId>`
+            `<artifactId>mysql-connector-java</artifactId>`
+            `<scope>runtime</scope>`
+        `</dependency>`
+        `<dependency>`
+            `<groupId>org.postgresql</groupId>`
+            `<artifactId>postgresql</artifactId>`
+            `<scope>runtime</scope>`
+        `</dependency>`
